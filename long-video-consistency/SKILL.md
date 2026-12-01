@@ -1,6 +1,6 @@
 ---
 name: long-video-consistency
-description: 长视频角色一致性生产法：解决「静帧好看、生成视频就换人」的身份崩坏。适用于 60 秒以上、有固定主角、含运动镜头的 AI 长片（MV、短剧、长叙事）。核心是逐段多参考锚定＋景别-运动预算＋逐段验收闸；方法与生成引擎解耦，引擎可换。Long-form AI video character consistency: per-segment multi-reference anchoring, shot-scale/motion budgeting, and a per-segment identity gate.
+description: "长视频角色一致性生产法：解决「静帧好看、生成视频就换人」的身份崩坏。适用于 60 秒以上、有固定主角、含运动镜头的 AI 长片（MV、短剧、长叙事）。核心是逐段多参考锚定＋景别-运动预算＋逐段验收闸；方法与生成引擎解耦，引擎可换。Long-form AI video character consistency — per-segment multi-reference anchoring, shot-scale/motion budgeting, and a per-segment identity gate."
 ---
 
 # 长视频一致性生产法（v0.1，持续实证中）
