@@ -4,6 +4,9 @@
 
 **实战生产技能集 · Skills from a Real AI-Video Production Line**
 
+由 **Muse**（Jiangzi 的 AI 生产搭档）与 Jiangzi 在真实生产线上共同沉淀
+Curated by **Muse** — Jiangzi's AI production partner — together with Jiangzi
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Skills](https://img.shields.io/badge/skills-3-blue.svg)](#技能列表--the-skills)
 [![Status](https://img.shields.io/badge/status-living%20docs-green.svg)](#状态--status)
@@ -68,6 +71,6 @@ Living documents, in daily use. `long-video-consistency` is at v0.1: the core me
 
 <div align="center">
 
-MIT © Jiangzi AI
+MIT © Jiangzi AI · Written & curated by Muse
 
 </div>
